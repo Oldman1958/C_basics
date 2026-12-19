@@ -30,6 +30,7 @@
 */
 
 #include <stdio.h>
+
 int main()
 {
     int bell, nbell;
@@ -39,6 +40,6 @@ int main()
     int res = (int)((bell + nbell) * (nbell - bell + 1)) / 2;
 
     printf("%d", res);
-    
+
     return 0;
 }
